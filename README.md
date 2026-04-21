@@ -1,6 +1,5 @@
-#  Intelligent Video Understanding System
 
-##  Overview
+# Overview
 An AI-powered system that analyzes videos to detect objects, track movements, recognize actions, and generate human-readable summaries.
 
 ---
